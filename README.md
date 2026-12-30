@@ -31,7 +31,7 @@ v1.1.7 https://move2link.co/f50c8f6
 - Add a new optional dolby.bass_freq to change bass-enhancer-cutoff-frequency values. Please read Optionals below.
 - Fix sepolicy denials in Android 17
 
-v1.1.6 https://move2link.co/c4b2aa4
+v1.1.6
 - Update libmagiskpolicy.so from Magisk (debug) 31.0 (31000)
 - Add a new optional dolby.mod_xml to let users to use any modified/custom dap-default.xml. Please read Optionals below.
 
